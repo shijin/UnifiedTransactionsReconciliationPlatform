@@ -89,6 +89,7 @@ Traditional manual reconciliation is inefficient and fails to give real-time vis
 - Audit logs for merges and reconciliations.
 - Exception tracking table with suggested actions.
 - Power BI dashboard (.pbix file).
+- [Video Walkthrough](https://youtu.be/y20f0jqnL6I)
 
 ## Achievements
 - Designed and executed a full ETL + reconciliation pipeline.
